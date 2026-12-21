@@ -1,12 +1,18 @@
-- 👋 Hi, I’m @notstatic13
-- 👀 I’m interested in Full Stack Development      
-- 🌱 I’m currently learning React.js
-- 💞️ I’m looking to collaborate on open-source contributions and continuous learning  
-- 📫 How to reach me: ayush.cxdes@gmail.com
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: i can beatbox
+# Hi, I'm Ayush 👋
 
-<!---
-notstatic13/notstatic13 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm an MSc IT Management student at GBS Malta, aiming for business analyst
+roles. I combine Agile ways of working with SQL, Python and Power BI to turn
+business problems into clear requirements and data-backed recommendations.
+
+## Projects
+- **[Customer Churn Analysis]**:
+  analysed 7,043 telecom customers (public dataset) to find churn drivers and
+  built a logistic regression model to flag high-risk customers.
+- **[Student Early Warning System]**:
+  flags academically at-risk students using Python and Power BI.
+
+## Tools and methods
+Agile · Scrum · Jira · AI-assisted BA documentation · SQL · Python · Power BI
+
+## Contact
+📫 ayush.cxdes@gmail.com

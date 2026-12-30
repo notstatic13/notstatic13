@@ -1,6 +1,6 @@
 # Hi, I'm Ayush Ghosh 👋
 
-Business Analyst intern candidate based in Ta' Xbiex, Malta 🇲🇹. I hold a BCA from Techno Main Salt Lake (2022–2026) and start an MSc in Information Technology Management at GBS HE Malta in February 2027. I turn messy data into clear, actionable business decisions — requirements, KPI definitions, dashboards, and recommendations a team can actually ship.
+Business Analyst Intern based in Ta' Xbiex, Malta 🇲🇹. I hold a BCA from Techno Main Salt Lake (2022–2026) and start an MSc in Information Technology Management at GBS HE Malta in February 2027. I turn messy data into clear, actionable business decisions — requirements, KPI definitions, dashboards, and recommendations a team can actually ship.
 
 **Open to part-time Business Analyst / Data Analyst internships — up to 20 hours/week under my Malta study permit (Jobsplus employment licence), Malta-based or remote.**
 
